@@ -1,0 +1,6 @@
+{
+  "name": "UZER MEET",
+  "description": "Real-time video conferencing with local camera streams, meeting controls, screen-sharing, in-meeting chat, and historical logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
